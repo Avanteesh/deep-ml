@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 1 problems · 0 labs · 1 math · 3 intuition
+**7** solved · 3 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Compute the Cross Product of Two 3D Vectors](https://www.deep-ml.com/problems/118) | easy | 2026-04-15 | [solution](problems/0118-compute-the-cross-product-of-two-3d-vectors) |
+| [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-05-12 | [solution](problems/0116-derivative-of-a-polynomial) |
+| [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-05-12 | [solution](problems/0309-product-rule-for-derivatives) |
 
 ## Math
 

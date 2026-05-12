@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:46:42.825Z",
+  "generated_at": "2026-12-29T07:46:45.175Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -63,6 +63,32 @@
       "last_pushed_at": "2026-04-15T09:56:24.696Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-05-12T09:11:23.143Z",
+      "last_pushed_at": "2026-05-12T09:11:23.143Z",
+      "language": "python",
+      "lines": 2
+    },
+    "problem:309": {
+      "kind": "problem",
+      "id": "309",
+      "title": "Product Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/309",
+      "path": "problems/0309-product-rule-for-derivatives",
+      "first_solved_at": "2026-05-12T11:22:37.185Z",
+      "last_pushed_at": "2026-05-12T11:22:37.185Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }

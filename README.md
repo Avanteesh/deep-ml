@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 17 problems · 1 labs · 1 math · 3 intuition
+**23** solved · 18 problems · 1 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-05-14 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-05-13 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-05-14 | [solution](problems/0015-linear-regression-using-gradient-descent) |
+| [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-05-17 | [solution](problems/0146-momentum-optimizer) |
 | [Taylor Series Approximation](https://www.deep-ml.com/problems/310) | easy | 2026-05-14 | [solution](problems/0310-taylor-series-approximation) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-05-13 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Compute the Hessian Matrix](https://www.deep-ml.com/problems/218) | medium | 2026-05-14 | [solution](problems/0218-compute-the-hessian-matrix) |

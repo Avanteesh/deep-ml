@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:26:58.438Z",
+  "generated_at": "2026-12-29T06:50:28.256Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -24,6 +24,19 @@
       "last_pushed_at": "2026-12-29T06:26:57.703Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:fair-price": {
+      "kind": "intuition",
+      "id": "fair-price",
+      "title": "Is the bet worth it?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/fair-price",
+      "path": "intuition/fair-price-is-the-bet-worth-it",
+      "first_solved_at": "2026-12-29T06:50:27.386Z",
+      "last_pushed_at": "2026-12-29T06:50:27.386Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }

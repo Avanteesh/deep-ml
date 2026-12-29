@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:46:56.593Z",
+  "generated_at": "2026-12-29T08:52:15.245Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -385,6 +385,17 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-29T07:46:56.591Z",
       "last_pushed_at": "2026-12-29T07:46:56.591Z"
+    },
+    "math:961": {
+      "kind": "math",
+      "id": "961",
+      "title": "Limits of 0/0 Forms and L'Hôpital's Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/961",
+      "path": "math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule",
+      "first_solved_at": "2026-12-29T08:52:14.462Z",
+      "last_pushed_at": "2026-12-29T08:52:14.462Z"
     }
   }
 }

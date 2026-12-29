@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:26:57.224Z",
+  "generated_at": "2026-12-29T09:36:11.676Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -418,6 +418,17 @@
       "path": "math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x",
       "first_solved_at": "2026-12-29T09:26:56.400Z",
       "last_pushed_at": "2026-12-29T09:26:56.400Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-12-29T09:36:10.393Z",
+      "last_pushed_at": "2026-12-29T09:36:10.393Z"
     }
   }
 }

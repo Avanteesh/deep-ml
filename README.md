@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 18 problems · 1 labs · 12 math · 3 intuition
+**35** solved · 18 problems · 1 labs · 13 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-15 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-29 | [solution](math/0002-multivariate-calculus) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-29 | [solution](math/0003-neural-network-derivatives) |
+| [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-29 | [solution](math/0031-regularization-and-generalization) |
 | [Cox Proportional Hazards and the Hazard Ratio](https://www.deep-ml.com/math-problems/100) | hard | 2026-12-15 | [solution](math/0100-cox-proportional-hazards-and-the-hazard-ratio) |
 
 ## Intuition

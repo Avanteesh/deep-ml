@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 18 problems · 1 labs · 14 math · 3 intuition
+**37** solved · 18 problems · 1 labs · 15 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-29 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-29 | [solution](math/0030-ml-workflow-basics) |
 | [Rectifier Networks: From Softplus to the Rectifier with a Sharpness Parameter](https://www.deep-ml.com/math-problems/770) | easy | 2026-12-29 | [solution](math/0770-rectifier-networks-from-softplus-to-the-rectifier-with-a-sharpness-parameter) |
+| [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-29 | [solution](math/0007-vector-operations) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-12-15 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-29 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-29 | [solution](math/0012-inverse-and-rank) |

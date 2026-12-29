@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:47:53.785Z",
+  "generated_at": "2026-12-29T10:58:57.067Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -473,6 +473,19 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-29T09:47:52.845Z",
       "last_pushed_at": "2026-12-29T09:47:52.845Z"
+    },
+    "intuition:same-rule-everywhere": {
+      "kind": "intuition",
+      "id": "same-rule-everywhere",
+      "title": "Same rule everywhere",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/same-rule-everywhere",
+      "path": "intuition/same-rule-everywhere-same-rule-everywhere",
+      "first_solved_at": "2026-12-29T10:58:56.086Z",
+      "last_pushed_at": "2026-12-29T10:58:56.086Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }

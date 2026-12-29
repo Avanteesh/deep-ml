@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 18 problems · 1 labs · 17 math · 3 intuition
+**40** solved · 18 problems · 1 labs · 17 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-29 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-29 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-29 | [solution](intuition/fair-price-is-the-bet-worth-it) |
+| [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-29 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 
 ---
 

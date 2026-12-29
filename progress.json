@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:10:35.139Z",
+  "generated_at": "2026-12-29T09:26:57.224Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -407,6 +407,17 @@
       "path": "math/0770-rectifier-networks-from-softplus-to-the-rectifier-with-a-sharpness-parameter",
       "first_solved_at": "2026-12-29T09:10:33.857Z",
       "last_pushed_at": "2026-12-29T09:10:33.857Z"
+    },
+    "math:623": {
+      "kind": "math",
+      "id": "623",
+      "title": "Logarithmic Differentiation: The Derivative and Domain of x^x",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/623",
+      "path": "math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x",
+      "first_solved_at": "2026-12-29T09:26:56.400Z",
+      "last_pushed_at": "2026-12-29T09:26:56.400Z"
     }
   }
 }

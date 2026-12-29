@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:52:15.245Z",
+  "generated_at": "2026-12-29T09:10:35.139Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -396,6 +396,17 @@
       "path": "math/0961-limits-of-0-0-forms-and-l-h-pital-s-rule",
       "first_solved_at": "2026-12-29T08:52:14.462Z",
       "last_pushed_at": "2026-12-29T08:52:14.462Z"
+    },
+    "math:770": {
+      "kind": "math",
+      "id": "770",
+      "title": "Rectifier Networks: From Softplus to the Rectifier with a Sharpness Parameter",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/770",
+      "path": "math/0770-rectifier-networks-from-softplus-to-the-rectifier-with-a-sharpness-parameter",
+      "first_solved_at": "2026-12-29T09:10:33.857Z",
+      "last_pushed_at": "2026-12-29T09:10:33.857Z"
     }
   }
 }

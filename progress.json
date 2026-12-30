@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:52:57.914Z",
+  "generated_at": "2026-12-30T10:12:23.247Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -597,6 +597,17 @@
       "last_pushed_at": "2026-12-30T09:52:55.451Z",
       "language": "python",
       "lines": 10
+    },
+    "math:332": {
+      "kind": "math",
+      "id": "332",
+      "title": "The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?",
+      "difficulty": "medium",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/332",
+      "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
+      "first_solved_at": "2026-12-30T10:12:22.452Z",
+      "last_pushed_at": "2026-12-30T10:12:22.452Z"
     }
   }
 }

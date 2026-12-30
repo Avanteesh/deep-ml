@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 20 problems · 1 labs · 19 math · 7 intuition
+**48** solved · 20 problems · 1 labs · 20 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-29 | [solution](math/0001-derivatives-and-gradients) |
+| [From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing](https://www.deep-ml.com/math-problems/331) | easy | 2026-12-30 | [solution](math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-29 | [solution](math/0005-gradient-descent-updates) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-29 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-29 | [solution](math/0030-ml-workflow-basics) |

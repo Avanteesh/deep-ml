@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:47:00.749Z",
+  "generated_at": "2026-12-30T05:36:05.296Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -549,6 +549,19 @@
       "path": "math/0116-convolution-arithmetic-and-parameter-sharing",
       "first_solved_at": "2026-12-29T11:47:00.016Z",
       "last_pushed_at": "2026-12-29T11:47:00.016Z"
+    },
+    "intuition:both-lights-green": {
+      "kind": "intuition",
+      "id": "both-lights-green",
+      "title": "Both lights green",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/both-lights-green",
+      "path": "intuition/both-lights-green-both-lights-green",
+      "first_solved_at": "2026-12-30T05:36:04.691Z",
+      "last_pushed_at": "2026-12-30T05:36:04.691Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }

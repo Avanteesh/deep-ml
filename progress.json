@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:12:32.168Z",
+  "generated_at": "2026-12-30T09:52:57.914Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -584,6 +584,19 @@
       "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
       "first_solved_at": "2026-12-30T09:12:31.046Z",
       "last_pushed_at": "2026-12-30T09:12:31.046Z"
+    },
+    "intuition:math-or-memory": {
+      "kind": "intuition",
+      "id": "math-or-memory",
+      "title": "Is it the math or the memory?",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/math-or-memory",
+      "path": "intuition/math-or-memory-is-it-the-math-or-the-memory",
+      "first_solved_at": "2026-12-30T09:52:55.451Z",
+      "last_pushed_at": "2026-12-30T09:52:55.451Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }

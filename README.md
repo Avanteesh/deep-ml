@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 20 problems · 1 labs · 20 math · 7 intuition
+**49** solved · 20 problems · 1 labs · 20 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -71,6 +71,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-30 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-29 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-29 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-30 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-29 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-29 | [solution](intuition/output-size-output-size) |
 | [Random no-shows](https://www.deep-ml.com/intuition/random-no-shows) | easy | 2026-12-29 | [solution](intuition/random-no-shows-random-no-shows) |

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**54** solved · 22 problems · 1 labs · 21 math · 10 intuition
+**55** solved · 22 problems · 1 labs · 22 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -49,6 +49,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing](https://www.deep-ml.com/math-problems/331) | easy | 2026-12-30 | [solution](math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-29 | [solution](math/0005-gradient-descent-updates) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-29 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
+| [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-31 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-29 | [solution](math/0030-ml-workflow-basics) |
 | [Rectifier Networks: From Softplus to the Rectifier with a Sharpness Parameter](https://www.deep-ml.com/math-problems/770) | easy | 2026-12-29 | [solution](math/0770-rectifier-networks-from-softplus-to-the-rectifier-with-a-sharpness-parameter) |
 | [Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops](https://www.deep-ml.com/math-problems/330) | easy | 2026-12-30 | [solution](math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops) |

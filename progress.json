@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:00:19.096Z",
+  "generated_at": "2026-12-31T07:01:18.043Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -647,6 +647,19 @@
       "last_pushed_at": "2026-12-31T07:00:17.520Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:883": {
+      "kind": "problem",
+      "id": "883",
+      "title": "Implement a Linear Layer Forward Pass with Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/883",
+      "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
+      "first_solved_at": "2026-12-31T07:01:17.127Z",
+      "last_pushed_at": "2026-12-31T07:01:17.127Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }

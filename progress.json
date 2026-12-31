@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:12:23.247Z",
+  "generated_at": "2026-12-31T06:38:46.742Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -608,6 +608,19 @@
       "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
       "first_solved_at": "2026-12-30T10:12:22.452Z",
       "last_pushed_at": "2026-12-30T10:12:22.452Z"
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-31T06:38:46.057Z",
+      "last_pushed_at": "2026-12-31T06:38:46.057Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }

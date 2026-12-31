@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**50** solved · 20 problems · 1 labs · 21 math · 8 intuition
+**51** solved · 20 problems · 1 labs · 21 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-29 | [solution](intuition/output-size-output-size) |
 | [Random no-shows](https://www.deep-ml.com/intuition/random-no-shows) | easy | 2026-12-29 | [solution](intuition/random-no-shows-random-no-shows) |
 | [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-29 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-31 | [solution](intuition/the-shadow-the-shadow) |
 
 ---
 

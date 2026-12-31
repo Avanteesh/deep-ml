@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 22 problems · 1 labs · 22 math · 11 intuition
+**57** solved · 22 problems · 1 labs · 23 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-12-29 | [solution](math/0003-neural-network-derivatives) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-29 | [solution](math/0031-regularization-and-generalization) |
 | [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-30 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
+| [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-31 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Cox Proportional Hazards and the Hazard Ratio](https://www.deep-ml.com/math-problems/100) | hard | 2026-12-15 | [solution](math/0100-cox-proportional-hazards-and-the-hazard-ratio) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-12-29 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
